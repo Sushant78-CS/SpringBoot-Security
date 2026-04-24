@@ -1,4 +1,4 @@
-package com.example.Security;
+package com.example.Security.Repository;
 
 import com.example.Security.entity.Users;
 import org.springframework.data.jpa.repository.JpaRepository;
